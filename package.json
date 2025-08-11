@@ -1,0 +1,22 @@
+{
+  "name": "collate-open-files",
+  "displayName": "Collate Open Files",
+  "description": "Combines all open files into a single .txt file, saves it, opens it, and copies the content to the clipboard.",
+  "version": "0.0.1",
+  "publisher": "drchanesau5150",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "collate-open-files.collate",
+        "title": "Collate Open Files into TXT"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0"
+  }
+}

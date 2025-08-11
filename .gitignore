@@ -1,0 +1,13 @@
+# Dependencies
+/node_modules
+
+# VS Code specific
+.vscode/
+*.code-workspace
+
+# Build output
+/dist/
+/out/
+
+# OS generated files
+.DS_Store
