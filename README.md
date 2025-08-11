@@ -4,6 +4,8 @@ By: drchanesau5150@outlook.com (John Foster Aug. 8th, 2025)
 
 Quickly combine all of your open files into a single, organized text document. This extension is perfect for easily sharing code, creating context for AI prompts, or archiving the state of a workspace.
 
+NOT YET PUBLISHED TO VISUAL STUDIO CODE
+
 ---
 
 ## Features
